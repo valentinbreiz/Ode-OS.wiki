@@ -5,7 +5,7 @@ Vidéo de présentation : https://www.youtube.com/watch?v=c19-iWV9D-o
 
 Ode OS est un système d'exploitation réalisé avec Cosmos, écrit en C# et réalisé par valentinbreiz !
 
-## Pre-requis pour generer Ode OS
+## Pre-requis pour générer Ode OS
 
 * Visual Studio 2015
 * Installez Cosmos avec cette archive : [Cosmos](https://github.com/valentinbreiz/Cosmos)
@@ -17,24 +17,24 @@ Ode OS est un système d'exploitation réalisé avec Cosmos, écrit en C# et ré
 ### La version 0.0.2 contient plusieurs fonctionnalités :
 * Création suppression modification de dossiers ou fichiers
 * Déplacement dans les dossiers
-* Commandes mise hors tension ou redemarrer
+* Commandes mise hors tension ou redémarrer
 * Quelques autres commandes utiles à voir ci dessous
 * Tests rudimentaires
-* Applications pre-installés basiques
+* Applications pré-installés basiques
 * Correction de quelques erreurs.
-* Blue Screen of Death quand il y a une erreur systeme.
+* Blue Screen of Death quand il y a une erreur système.
 
 ### À venir dans la version 0.0.3 et autres :
-Etat mis à jour le 06/06/2017
+État mis à jour le 06/06/2017
 
 * Port de Ode vers Visual Studio 2017                             :grey_question: **Presque terminé**
 * Lancer des programmes consoles complets.                        :heavy_check_mark:
-  - Integration d'un editeur de texte                             :grey_question: **Presque terminé**
-  - Amelioration application parametres                           :grey_question: **Presque terminé**
-  - Integration de [Snake](https://github.com/bartashevich/Snake) :heavy_check_mark:
+  - Intégration d'un éditeur de texte                             :grey_question: **Presque terminé**
+  - Amélioration application paramètres                           :grey_question: **Presque terminé**
+  - Intégration de [Snake](https://github.com/bartashevich/Snake) :heavy_check_mark:
 
 * Corriger quelques erreurs.                                      :grey_question: **En cours**
-* Installation de OdeOS                                           :heavy_check_mark:
+* Installation de Ode                                             :heavy_check_mark:
   - Installation et désinstallation                               :heavy_check_mark:
   - Formatage                                                     :x: **Pas implémenté dans Cosmos**
 * Pouvoir supprimer un dossier qui contient des fichiers.         :heavy_check_mark:
@@ -49,9 +49,9 @@ Etat mis à jour le 06/06/2017
 
 ## Commandes
 
-### Commandes systemes :
+### Commandes systèmes :
 
-Permet de redemarrer Ode OS :
+Permet de redémarrer Ode OS :
 ```
 reboot
 ```
@@ -87,7 +87,7 @@ ou pour retour :
 ```
 cd ..
 ```
-Verouiller Ode OS :
+Verrouiller Ode OS :
 ```
 lock
 ```
@@ -127,7 +127,7 @@ infos
 ```
 
 ### Commandes tests :
-Permet de réaliser un crash test du systeme :
+Permet de réaliser un crash test du système :
 ```
 test_crash
 ```
